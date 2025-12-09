@@ -1,0 +1,911 @@
+<!-- Crypto Background Elements -->
+    <div class="crypto-symbols">
+        <div class="crypto-symbol">₿</div>
+        <div class="crypto-symbol">Ξ</div>
+        <div class="crypto-symbol">₳</div>
+        <div class="crypto-symbol">◊</div>
+        <div class="crypto-symbol">₿</div>
+        <div class="crypto-symbol">Ξ</div>
+        <div class="crypto-symbol">₳</div>
+        <div class="crypto-symbol">◊</div>
+    </div>
+
+    <div class="trading-lines">
+        <div class="trading-line"></div>
+        <div class="trading-line"></div>
+        <div class="trading-line"></div>
+        <div class="trading-line"></div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <div class="theme-toggle">
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+            <i class="fas fa-sun theme-icon-light"></i>
+            <i class="fas fa-moon theme-icon-dark"></i>
+        </button>
+    </div>
+
+    <main class="register-main">
+        <div class="container-fluid h-100">
+            <div class="row h-100">
+                <!-- Left Side - Branding -->
+                <div class="col-lg-6 d-none d-lg-flex register-left">
+                    <div class="register-branding">
+                        <div class="brand-logo">
+                            <img src="/images/logo.svg" alt="Logo" style="width: 120px; height: 120px;" class="img-fluid">
+                        </div>
+                        <h1 class="brand-title">Join Supernet Today</h1>
+                        <p class="brand-subtitle">
+                            Start your cryptocurrency investment journey with us. 
+                            Create your account and begin earning with our secure platform.
+                        </p>
+                        <div class="brand-features">
+                            <div class="feature-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Secure Platform</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>High Returns</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <span>Referral Program</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Registration Form -->
+                <div class="col-lg-6 d-flex align-items-center register-right">
+                    <div class="register-container">
+                        <div class="register-card">
+                            <div class="register-header">
+                                <div class="register-logo">
+                                    <img src="/images/logo.svg" alt="Logo" style="width: 120px; height: 120px;" class="img-fluid">
+                                </div>
+                                <h2 class="register-title">Create Account</h2>
+                                <p class="register-subtitle">Join thousands of investors worldwide</p>
+                                
+                                                            </div>
+
+                            <div class="register-body">
+                                <form class="register-form" method="POST" action="#">
+                                    <input type="hidden" name="_token" value="VeQSj0qXaEi4u9w7TNKMnRi6Y7DwhkYIZal4Rxlo" autocomplete="off">
+                                                                        <input type="hidden" value="23654" name="sponsor">
+                                    
+                                    <!-- Email Field -->
+                                    
+
+                                    <!-- Name Field -->
+                                    
+
+                                    <!-- Username Field -->
+                                    
+
+                                    <!-- Phone Number Field -->
+                                    <div class="form-group">
+                                        <label class="form-label">
+                                            <i class="fas fa-phone me-2"></i>Phone Number
+                                        </label>
+                                        <div class="input-group">
+                                            <input type="number" 
+                                                   name="username" 
+                                                   class="form-control " 
+                                                   placeholder="Enter your phone number"
+                                                   value=""
+                                                   required
+                                                   autocomplete="tel">
+                                        </div>
+                                                                            </div>
+
+                                    <!-- Country Field -->
+                                    
+
+                                    <!-- Password Field -->
+                                    <div class="form-group">
+                                        <label class="form-label">
+                                            <i class="fas fa-lock me-2"></i>Password
+                                        </label>
+                                        <div class="input-group">
+                                            <input type="password" 
+                                                   name="password" 
+                                                   class="form-control " 
+                                                   placeholder="Create a strong password"
+                                                   required
+                                                   autocomplete="new-password"
+                                                   id="password">
+                                            <button type="button" class="input-group-text toggle-password" onclick="togglePassword()">
+                                                <i class="fas fa-eye" id="toggleIcon"></i>
+                                            </button>
+                                        </div>
+                                                                            </div>
+
+                                    <!-- Confirm Password Field -->
+                                    <div class="form-group">
+                                        <label class="form-label">
+                                            <i class="fas fa-lock me-2"></i>Confirm Password
+                                        </label>
+                                        <div class="input-group">
+                                            <input type="password" 
+                                                   name="password_confirmation" 
+                                                   class="form-control" 
+                                                   placeholder="Confirm your password"
+                                                   required
+                                                   autocomplete="new-password"
+                                                   id="password_confirmation">
+                                            <button type="button" class="input-group-text toggle-password" onclick="togglePasswordConfirm()">
+                                                <i class="fas fa-eye" id="toggleIconConfirm"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Terms and Conditions -->
+                                    <div class="form-check mb-4">
+                                        <input type="checkbox" class="form-check-input" name="terms" id="terms" required>
+                                        <label class="form-check-label" for="terms">
+                                            I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="terms-link">Privacy Policy</a>
+                                        </label>
+                                    </div>
+
+                                    <!-- Register Button -->
+                                    <button type="submit" class="btn btn-register">
+                                        <span class="btn-text">Create Account</span>
+                                        <div class="btn-loader">
+                                            <i class="fas fa-spinner fa-spin"></i>
+                                        </div>
+                                    </button>
+                                </form>
+
+                                <!-- Sign In Link -->
+                                <div class="register-footer">
+                                    <p class="signin-text">
+                                        Already have an account? 
+                                        <a href="/" class="signin-link">Sign In</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom Styles -->
+    <style>
+        /* Import Dashboard Theme Variables */
+        :root {
+            /* Light Theme */
+            --primary-color: #667eea;
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-color: #f093fb;
+            --accent-color: #4facfe;
+            --success-color: #00d4aa;
+            --warning-color: #ffb347;
+            --danger-color: #ff6b6b;
+            --info-color: #4facfe;
+            
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-tertiary: #f1f5f9;
+            --bg-card: #ffffff;
+            --bg-glass: rgba(255, 255, 255, 0.1);
+            
+            --text-primary: #1a202c;
+            --text-secondary: #4a5568;
+            --text-muted: #718096;
+            --text-inverse: #ffffff;
+            
+            --border-color: #e2e8f0;
+            --border-light: #f1f5f9;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        [data-theme="dark"] {
+            /* Dark Theme */
+            --primary-color: #8b5cf6;
+            --primary-gradient: linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%);
+            --secondary-color: #f59e0b;
+            --accent-color: #06b6d4;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --info-color: #06b6d4;
+            
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-tertiary: #334155;
+            --bg-card: #1e293b;
+            --bg-glass: rgba(30, 41, 59, 0.8);
+            
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --text-inverse: #0f172a;
+            
+            --border-color: #334155;
+            --border-light: #475569;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.3);
+            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Base Styles */
+        body {
+            font-family: 'Inter', sans-serif !important;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        /* Crypto Background */
+        .crypto-symbols {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -2;
+            overflow: visible;
+        }
+
+        .crypto-symbol {
+            position: absolute;
+            font-size: 3rem;
+            color: rgba(102, 126, 234, 0.1);
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: bold;
+            animation: cryptoFloat 20s linear infinite;
+        }
+
+        .crypto-symbol:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .crypto-symbol:nth-child(2) { top: 20%; right: 15%; animation-delay: 3s; }
+        .crypto-symbol:nth-child(3) { top: 60%; left: 5%; animation-delay: 6s; }
+        .crypto-symbol:nth-child(4) { top: 70%; right: 10%; animation-delay: 9s; }
+        .crypto-symbol:nth-child(5) { top: 40%; left: 20%; animation-delay: 12s; }
+        .crypto-symbol:nth-child(6) { top: 80%; right: 30%; animation-delay: 15s; }
+        .crypto-symbol:nth-child(7) { top: 30%; right: 5%; animation-delay: 18s; }
+        .crypto-symbol:nth-child(8) { top: 50%; left: 15%; animation-delay: 21s; }
+
+        .trading-lines {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -2;
+            overflow: visible;
+        }
+
+        .trading-line {
+            position: absolute;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.2), transparent);
+            animation: cryptoPulse 8s ease-in-out infinite;
+        }
+
+        .trading-line:nth-child(1) { top: 30%; left: 0; width: 40%; animation-delay: 0s; }
+        .trading-line:nth-child(2) { top: 60%; right: 0; width: 35%; animation-delay: 2s; }
+        .trading-line:nth-child(3) { top: 80%; left: 0; width: 50%; animation-delay: 4s; }
+        .trading-line:nth-child(4) { top: 15%; left: 0; width: 30%; animation-delay: 6s; }
+
+        /* Theme Toggle */
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .theme-toggle-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            background: var(--bg-glass);
+            backdrop-filter: blur(20px);
+            color: var(--text-primary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .theme-toggle-btn:hover {
+            transform: scale(1.1);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .theme-icon-light,
+        .theme-icon-dark {
+            position: absolute;
+            transition: all 0.3s ease;
+        }
+
+        [data-theme="light"] .theme-icon-dark {
+            opacity: 0;
+            transform: rotate(180deg);
+        }
+
+        [data-theme="dark"] .theme-icon-light {
+            opacity: 0;
+            transform: rotate(180deg);
+        }
+
+        /* Main Layout */
+        .register-main {
+            min-height: 100vh;
+            position: relative;
+            z-index: 1;
+            background: var(--bg-primary);
+        }
+
+        .register-left {
+            background: var(--primary-gradient);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .register-left::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="crypto-pattern" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23crypto-pattern)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .register-branding {
+            position: relative;
+            z-index: 2;
+            padding: 4rem;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .brand-logo {
+            margin-bottom: 2rem;
+        }
+
+        .logo-img {
+            width: 120px;
+            height: auto;
+            filter: brightness(0) invert(1);
+        }
+
+        .brand-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .brand-subtitle {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 3rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .brand-features {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: white;
+            font-size: 1.1rem;
+        }
+
+        .feature-item i {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        /* Right Side */
+        .register-right {
+            background: var(--bg-glass);
+            backdrop-filter: blur(20px);
+            padding: 2rem;
+        }
+
+        .register-container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .register-card {
+            background: var(--bg-glass);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .register-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .register-logo {
+            margin-bottom: 1.5rem;
+        }
+
+        .logo-small {
+            width: 80px;
+            height: auto;
+        }
+
+        .register-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .register-subtitle {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .referral-badge {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            color: var(--text-primary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .input-group {
+            position: relative;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            background: var(--bg-glass);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            color: var(--text-primary);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control::placeholder {
+            color: var(--text-muted);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            background: var(--bg-card);
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .input-group-text {
+            position: absolute;
+            right: 0.75rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            padding: 0;
+            z-index: 10;
+        }
+
+        .form-check {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .form-check-input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--primary-color);
+            margin-top: 0.2rem;
+        }
+
+        .form-check-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .terms-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .terms-link:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        /* Register Button */
+        .btn-register {
+            width: 100%;
+            padding: 0.875rem 1.5rem;
+            background: rgb(0, 115, 255);
+            border: none;
+            border-radius: 12px;
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-register:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 115, 255, 0.3);
+        }
+
+        .btn-register:active {
+            transform: translateY(0);
+        }
+
+        .btn-loader {
+            display: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .btn-register.loading .btn-text {
+            opacity: 0;
+        }
+
+        .btn-register.loading .btn-loader {
+            display: block;
+        }
+
+        /* Footer */
+        .register-footer {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .signin-text {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .signin-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .signin-link:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes cryptoFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+
+        @keyframes cryptoPulse {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.6; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .register-card {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 991px) {
+            .register-left {
+                display: none !important;
+            }
+
+            .register-right {
+                background: var(--bg-primary);
+            }
+
+            .register-container {
+                max-width: 450px;
+            }
+
+            .register-card {
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .register-right {
+                padding: 1rem;
+            }
+
+            .register-card {
+                padding: 1.5rem;
+            }
+
+            .brand-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Error States */
+        .is-invalid {
+            border-color: var(--danger-color) !important;
+            box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
+        }
+
+        .invalid-feedback {
+            display: block;
+            color: var(--danger-color);
+            font-size: 0.8rem;
+            margin-top: 0.25rem;
+        }
+    </style>
+
+    <!-- JavaScript -->
+    <script>
+        // Theme Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const themeToggle = document.getElementById('themeToggle');
+            const body = document.body;
+            
+            // Load saved theme or default to light
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            body.setAttribute('data-theme', savedTheme);
+            
+            // Theme toggle event listener
+            themeToggle.addEventListener('click', function() {
+                const currentTheme = body.getAttribute('data-theme');
+                const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+                
+                body.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+            });
+        });
+
+        function togglePassword() {
+            const passwordInput = document.getElementById('password');
+            const toggleIcon = document.getElementById('toggleIcon');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.classList.remove('fa-eye');
+                toggleIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.classList.remove('fa-eye-slash');
+                toggleIcon.classList.add('fa-eye');
+            }
+        }
+
+        function togglePasswordConfirm() {
+            const passwordInput = document.getElementById('password_confirmation');
+            const toggleIcon = document.getElementById('toggleIconConfirm');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.classList.remove('fa-eye');
+                toggleIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.classList.remove('fa-eye-slash');
+                toggleIcon.classList.add('fa-eye');
+            }
+        }
+
+        function validateUsername(input) {
+            const username = input.value;
+            const regex = /^[a-zA-Z0-9_]+$/;
+            const minLength = 3;
+            
+            // Remove any spaces from the input
+            if (username.includes(' ')) {
+                input.value = username.replace(/\s/g, '');
+            }
+            
+            // Check if username meets requirements
+            if (username.length > 0) {
+                if (!regex.test(username)) {
+                    input.setCustomValidity('Username can only contain letters, numbers, and underscores. No spaces allowed.');
+                    input.classList.add('is-invalid');
+                } else if (username.length < minLength) {
+                    input.setCustomValidity('Username must be at least 3 characters long.');
+                    input.classList.add('is-invalid');
+                } else {
+                    input.setCustomValidity('');
+                    input.classList.remove('is-invalid');
+                }
+            } else {
+                input.setCustomValidity('');
+                input.classList.remove('is-invalid');
+            }
+        }
+
+        // Form submission with loading state
+        document.querySelector('.register-form').addEventListener('submit', function(e) {
+            const submitBtn = document.querySelector('.btn-register');
+            submitBtn.classList.add('loading');
+            submitBtn.disabled = true;
+        });
+
+        // Add ripple effect to buttons
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    background: rgba(255, 255, 255, 0.3);
+                    border-radius: 50%;
+                    transform: scale(0);
+                    animation: ripple 0.6s linear;
+                    pointer-events: none;
+                `;
+                
+                this.style.position = 'relative';
+                this.style.overflow = 'hidden';
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Add ripple animation keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                0% {
+                    transform: scale(0);
+                    opacity: 1;
+                }
+                100% {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="theme-color" content="#667eea">
+
+    <title>Supernet | Authentication</title>
+    
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="/css/nucleo-icons.css" rel="stylesheet" />
+    <link href="/css/nucleo-svg.css" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/42d5adcbca.js" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" />
+    <link id="pagestyle" href="/css/soft-ui-dashboard.css?v=1.0.3" rel="stylesheet" />
+</head>
+
+<body class="crypto-bg" data-theme="light">
+
+    
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+  s1.async=true;
+  s1.src='https://embed.tawk.to/6473252f74285f0ec46e0c52/1jc1bl1bd';
+  s1.charset='UTF-8';
+  s1.setAttribute('crossorigin','*');
+  s0.parentNode.insertBefore(s1,s0);
+  })();
+  </script>
+  <!--End of Tawk.to Script-->
+
+<!--   Core JS Files   -->
+<script src="/js/popper.min.js"></script>
+<script src="/js/bootstrap.min.js"></script>
+<script src="/js/perfect-scrollbar.min.js"></script>
+<script src="/js/smooth-scrollbar.min.js"></script>
+<script>
+  var win = navigator.platform.indexOf('Win') > -1;
+  if (win && document.querySelector('#sidenav-scrollbar')) {
+    var options = {
+      damping: '0.5'
+    }
+    Scrollbar.init(document.querySelector('#sidenav-scrollbar'), options);
+  }
+</script>
+<!-- Github buttons -->
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+<!-- Control Center for Soft Dashboard: parallax effects, scripts for the example pages etc -->
+<script src="/js/soft-ui-dashboard.min.js?v=1.0.3"></script>
+</body>
+
+</html>

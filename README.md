@@ -1,2 +1,47 @@
-# newscamplatform-netlify-app
-Website files from https://newscamplatform.netlify.app/ - Downloaded via ShacksZip
+# newscamplatform.netlify.app
+
+**Source:** https://newscamplatform.netlify.app/
+**Downloaded:** 2025-12-09T14:23:29.882Z
+**Total Files:** 24
+**Mode:** Full Extraction (Frontend + Backend + Config)
+
+## 📁 Directory Structure
+
+```
+├── index.html          # Main page
+├── pages/              # Additional HTML pages
+├── css/                # All stylesheets
+├── js/                 # All JavaScript (including inline)
+├── images/             # All images & icons
+├── fonts/              # Font files
+├── data/               # JSON, XML, CSV, config data
+├── database/           # SQL, SQLite, database dumps
+├── backend/            # PHP, Python, Ruby, Java, Go files
+├── templates/          # Template files
+├── config/             # Configuration files (.env, .htaccess, etc.)
+├── media/              # Audio & video files
+├── docs/               # PDF, Word, Excel documents
+├── pwa/                # PWA manifest & service workers
+├── sourcemaps/         # JavaScript source maps
+├── archives/           # ZIP, RAR, TAR files
+└── assets/             # Other assets
+```
+
+## ✅ What's Included
+
+- All HTML pages (crawled)
+- All CSS stylesheets + embedded resources
+- All JavaScript files + inline scripts
+- All images (src, srcset, lazy-load, backgrounds, icons)
+- All fonts (WOFF, WOFF2, TTF, OTF)
+- Data files (JSON, XML, CSV, YAML)
+- Configuration files (.env, .htaccess, config.php, etc.)
+- Database files (SQL dumps, SQLite if accessible)
+- Backend files (PHP, Python, Ruby, etc. if accessible)
+- Media files (audio, video)
+- Documents (PDF, DOC, XLS)
+- PWA manifest & service workers
+- Source maps
+
+---
+*Downloaded using [ShacksZip](https://zip-source-code.vercel.app) - Complete Website Downloader*
